@@ -1,0 +1,126 @@
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:#020617;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    opacity:0.7;
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:18px;
+    opacity:0.8;
+}
+
+section{
+    padding:70px 40px;
+    max-width:1000px;
+    margin:auto;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#020617;
+    padding:25px;
+    border-radius:12px;
+    width:260px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#020617;
+    margin-top:60px;
+}
+
+@media(max-width:768px){
+    header{
+        flex-direction:column;
+        gap:10px;
+        text-align:center;
+    }
+
+    .hero h1{
+        font-size:30px;
+    }
+}
+
+.foto {
+    width: 200px;
+    margin-left: 50px;
+}
+
+.java {
+    width: 260px;
+}
+
+.C {
+    width: 260px;
+}
+
+.pacote {
+    width: 260px;
+}
+
+.Games {
+    width: 260px;
+}
+
+.rh {
+    width: 260px;
+}
+.bank {
+    width: 260px;
+    height: 190px;
+}
+
+.html_css {
+    width: 260px;
+}
